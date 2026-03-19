@@ -12,7 +12,7 @@ Deliver the same practical, on-demand PR review experience as OpenReview, while 
 
 ### Validated
 
-(None yet — ship to validate)
+(None yet - ship to validate)
 
 ### Active
 
@@ -24,10 +24,10 @@ Deliver the same practical, on-demand PR review experience as OpenReview, while 
 
 ### Out of Scope
 
-- A fully Codex-native agent runtime in v1 — the first release prioritizes upstream parity over redesign.
-- Non-GitHub source control providers — the initial product is for GitHub pull request review only.
-- A generalized multi-provider review platform — v1 is specifically about proving OpenAI viability in the upstream product shape.
-- Significant departures from the upstream Vercel deployment model — keep infrastructure choices familiar until the OpenAI fork works end to end.
+- A fully Codex-native agent runtime in v1 - the first release prioritizes upstream parity over redesign.
+- Non-GitHub source control providers - the initial product is for GitHub pull request review only.
+- A generalized multi-provider review platform - v1 is specifically about proving OpenAI viability in the upstream product shape.
+- Significant departures from the upstream Vercel deployment model - keep infrastructure choices familiar until the OpenAI fork works end to end.
 
 ## Context
 
@@ -37,18 +37,18 @@ The project is also a learning vehicle. The first goal is to get a clean, readab
 
 ## Constraints
 
-- **Architecture**: Stay close to the upstream Vercel-first stack in v1 — this reduces migration risk and keeps the comparison to upstream honest.
-- **Model provider**: Use OpenAI instead of Anthropic — the fork needs to prove the agent layer can work without Claude-specific dependencies.
-- **Adoption path**: Personal use first, then public and company rollout — early versions need to be practical, not just interesting.
-- **Code quality**: Keep implementations clean and readable — maintainability matters because this fork is expected to evolve beyond parity later.
+- **Architecture**: Stay close to the upstream Vercel-first stack in v1 - this reduces migration risk and keeps the comparison to upstream honest.
+- **Model provider**: Use OpenAI instead of Anthropic - the fork needs to prove the agent layer can work without Claude-specific dependencies.
+- **Adoption path**: Personal use first, then public and company rollout - early versions need to be practical, not just interesting.
+- **Code quality**: Keep implementations clean and readable - maintainability matters because this fork is expected to evolve beyond parity later.
 
 ## Key Decisions
 
 | Decision | Rationale | Outcome |
 |----------|-----------|---------|
-| Prioritize feature parity for v1 | The fastest way to validate the product is to preserve the upstream UX and swap the AI layer with minimal unnecessary redesign | — Pending |
-| Keep the upstream Vercel deployment model for v1 | Familiar infrastructure lowers risk while the OpenAI integration is still being proven | — Pending |
-| Treat a more Codex-native agent loop as a later milestone | It is more interesting long term, but it would blur the initial validation goal if introduced too early | — Pending |
+| Prioritize feature parity for v1 | The fastest way to validate the product is to preserve the upstream UX and swap the AI layer with minimal unnecessary redesign | - Pending |
+| Keep the upstream Vercel deployment model for v1 | Familiar infrastructure lowers risk while the OpenAI integration is still being proven | - Pending |
+| Treat a more Codex-native agent loop as a later milestone | It is more interesting long term, but it would blur the initial validation goal if introduced too early | - Pending |
 
 ---
 *Last updated: 2026-03-19 after initialization*
