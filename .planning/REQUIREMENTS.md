@@ -35,6 +35,8 @@
 - [ ] **SKIL-01**: Review run can load compatible review skills from `.agents/skills/` when they are present.
 - [ ] **OPS-01**: Operator can configure required GitHub, OpenAI, and runtime environment variables without changing application code.
 - [ ] **OPS-02**: Operator can deploy the app in a Vercel-first setup and complete an end-to-end validation on a real pull request.
+- [ ] **OPS-03**: Operator can inspect review state and failure logs to debug a broken or noisy run.
+- [ ] **OPS-04**: Operator can follow a documented trial and rollout guide for personal, open-source, or company use.
 
 ## v2 Requirements
 
@@ -61,28 +63,30 @@
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| GH-01 | TBD | Pending |
-| GH-02 | TBD | Pending |
-| GH-03 | TBD | Pending |
-| GH-04 | TBD | Pending |
-| EXEC-01 | TBD | Pending |
-| EXEC-02 | TBD | Pending |
-| EXEC-03 | TBD | Pending |
-| EXEC-04 | TBD | Pending |
-| REV-01 | TBD | Pending |
-| REV-02 | TBD | Pending |
-| REV-03 | TBD | Pending |
-| FIX-01 | TBD | Pending |
-| FIX-02 | TBD | Pending |
-| SKIL-01 | TBD | Pending |
-| OPS-01 | TBD | Pending |
-| OPS-02 | TBD | Pending |
+| GH-01 | Phase 1 | Pending |
+| GH-02 | Phase 2 | Pending |
+| GH-03 | Phase 2 | Pending |
+| GH-04 | Phase 3 | Pending |
+| EXEC-01 | Phase 2 | Pending |
+| EXEC-02 | Phase 2 | Pending |
+| EXEC-03 | Phase 1 | Pending |
+| EXEC-04 | Phase 2 | Pending |
+| REV-01 | Phase 3 | Pending |
+| REV-02 | Phase 3 | Pending |
+| REV-03 | Phase 3 | Pending |
+| FIX-01 | Phase 3 | Pending |
+| FIX-02 | Phase 3 | Pending |
+| SKIL-01 | Phase 4 | Pending |
+| OPS-01 | Phase 1 | Pending |
+| OPS-02 | Phase 5 | Pending |
+| OPS-03 | Phase 4 | Pending |
+| OPS-04 | Phase 5 | Pending |
 
 **Coverage:**
-- v1 requirements: 16 total
-- Mapped to phases: 0
-- Unmapped: 16
+- v1 requirements: 18 total
+- Mapped to phases: 18
+- Unmapped: 0
 
 ---
 *Requirements defined: 2026-03-19*
-*Last updated: 2026-03-19 after initial definition*
+*Last updated: 2026-03-20 after roadmap creation*
